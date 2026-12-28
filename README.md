@@ -5,8 +5,6 @@ As is very common, there are legacy systems/applications without any documentati
 
 In our case, we will use graph database Neo4j and **automatically** create the application model that will describe basic entities as are **screens** (343 pcs), **fragments** (159 pcs), **roles** (36 pcs), **files** (465 pcs) and **relations** (1702 pcs) between them.
 
-**HTML version** of automatically generated model is available [**here**](http://www.bobovo.eu/ScreenModel/index.html). It's an export from Sparx Enterprise Architect to HTML.
-
 In analytic part using a graph database Neo4j we will identify:
 - application communities
 - communities where fragments are used
@@ -81,6 +79,8 @@ The solution is a mix of the following technologies, tools, standards:
 - creates a new diagram, 
 - inserts defined elements
 - formats the layout of the elements in the diagram.
+
+The script reads the files from `C:\ScreenDocumentation\ExportFromNeo4j\`. If you cloned the repository elsewhere, change the `path` variable in the script.
 
 For example by following diagram definition:
 
