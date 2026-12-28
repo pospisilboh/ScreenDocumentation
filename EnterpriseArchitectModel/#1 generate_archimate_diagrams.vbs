@@ -208,7 +208,7 @@ sub main1()
 
 	GetElementsGuidMapping "GUID"
 	
-	path = "c:\Work\CSSZ\Model\ExportFromNeo4j\"
+	path = "C:\ScreenDocumentation\ExportFromNeo4j\"
 	
 	GetDiagramsDefinition path & "links.csv"
 	GenerateDiagrams "Obrazovky - pøechody", "Pøehled pøechodù mezi obrazovkami.", "ArchiMate3"
@@ -224,7 +224,7 @@ sub main()
 
 	GetElementsGuidMapping "GUID"
 	
-	path = "c:\Work\CSSZ\Model\ExportFromNeo4j\"
+	path = "C:\ScreenDocumentation\ExportFromNeo4j\"
 	
 	GetDiagramsDefinition path & "links.csv"
 	GenerateDiagrams "Screens - transitions between screens", "Overview of transitions between screens.", "ArchiMate3"
